@@ -24,6 +24,24 @@
     "sameAs": ["https://t.me/nadya_o_balanse", "https://t.me/nadya_rodionova"]
   }
   </script>
+<style>
+.diploma-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:start}
+.diploma-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.diploma-card summary{display:grid;gap:.35rem;padding:1.35rem;cursor:pointer;list-style:none}
+.diploma-card summary::-webkit-details-marker{display:none}
+.diploma-card summary:focus-visible{outline:3px solid var(--accent-dark);outline-offset:-4px}
+.diploma-card summary strong{font-family:var(--font-serif);font-size:1.55rem;line-height:1.2}
+.diploma-card summary span:not(.diploma-kind):not(.diploma-action){font-size:.95rem;color:var(--text-muted)}
+.diploma-kind{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-dark);font-weight:600}
+.diploma-action{font-size:.9rem;color:var(--accent-dark);font-weight:600;margin-top:.35rem}
+.diploma-action::after{content:" ↓"}
+.diploma-card[open] .diploma-action::after{content:" ↑"}
+.diploma-body{padding:0 1.35rem 1.35rem;font-size:.95rem}
+.diploma-body img{display:block;width:100%;height:auto;border-radius:8px;margin:.8rem 0}
+.diploma-rotated{position:relative;width:100%;aspect-ratio:1.45;overflow:hidden;margin:.8rem 0}
+.diploma-rotated img{position:absolute;top:50%;left:50%;width:69%;max-width:none;margin:0;transform:translate(-50%,-50%) rotate(-90deg)}
+@media(max-width:700px){.diploma-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">К содержанию</a>
@@ -123,6 +141,36 @@
             <span class="tag">Шаманизм</span>
           </div>
         </aside>
+      </div>
+    </section>
+    <section class="section" id="obrazovanie">
+      <div class="container">
+        <header class="section-head">
+          <h2>Образование и профессиональная подготовка</h2>
+          <p>Обучение и методы, которые дополняют мой опыт индивидуальной и групповой работы. Нажмите на карточку, чтобы посмотреть документ.</p>
+        </header>
+        <div class="diploma-grid">
+          <details class="diploma-card">
+            <summary><span class="diploma-kind">Профессиональная переподготовка · 2024</span><strong>Психологическое консультирование</strong><span>Техника возврата управления · 252 академических часа</span><span class="diploma-action">Посмотреть диплом и приложения</span></summary>
+            <div class="diploma-body"><p>Учебный центр «Степень свободы». Квалификация по диплому — «Психолог».</p><img src="../images/education/08.jpg" loading="lazy" alt="Диплом о профессиональной переподготовке по психологическому консультированию"><p>Приложения к диплому:</p><div class="diploma-rotated"><img src="../images/education/11.jpg" loading="lazy" alt="Приложение к диплому: квалификация и объём подготовки"></div><div class="diploma-rotated"><img src="../images/education/09.jpg" loading="lazy" alt="Приложение к диплому: дисциплины и часы обучения"></div></div>
+          </details>
+          <details class="diploma-card">
+            <summary><span class="diploma-kind">Повышение квалификации · 2023</span><strong>Мастер коммуникации</strong><span>Обучение коммуникации и работе с конфликтами</span><span class="diploma-action">Посмотреть удостоверение</span></summary>
+            <div class="diploma-body"><p>Учебный центр «Степень свободы».</p><div class="diploma-rotated"><img src="../images/education/19.jpg" loading="lazy" alt="Удостоверение о повышении квалификации по программе «Мастер коммуникации»"></div></div>
+          </details>
+          <details class="diploma-card">
+            <summary><span class="diploma-kind">Обучение методу</span><strong>Архетипический портрет</strong><span>Профессиональное консультирование · 64 часа</span><span class="diploma-action">Посмотреть диплом</span></summary>
+            <div class="diploma-body"><p>Центр А. А. Хшановской. Курс «Профессиональное консультирование по методу Психологический портрет на основе Архетипов».</p><img src="../images/education/23.jpg" loading="lazy" alt="Диплом о прохождении курса по психологическому портрету на основе архетипов"></div>
+          </details>
+          <details class="diploma-card">
+            <summary><span class="diploma-kind">Обучение методу · 2020</span><strong>Метод «МетаПортрет»</strong><span>Курс «Инструктор» · 213 часов</span><span class="diploma-action">Посмотреть сертификат</span></summary>
+            <div class="diploma-body"><p>Трансформационный институт развития сознания. Карта архетипических сценариев и квадранты психического взросления.</p><img src="../images/education/30.jpg" loading="lazy" alt="Сертификат о прохождении курса инструктора по методу МетаПортрет"></div>
+          </details>
+          <details class="diploma-card">
+            <summary><span class="diploma-kind">Высшее образование · 2001</span><strong>Лингвистика и межкультурная коммуникация</strong><span>Международный университет в Москве · диплом с отличием</span><span class="diploma-action">Посмотреть диплом</span></summary>
+            <div class="diploma-body"><p>Квалификация: лингвист, преподаватель, переводчик, специалист по межкультурному общению.</p><img src="../images/education/34.jpg" loading="lazy" alt="Диплом с отличием о высшем образовании по специальности лингвистика и межкультурная коммуникация"></div>
+          </details>
+        </div>
       </div>
     </section>
   </main>
