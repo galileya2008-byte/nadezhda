@@ -2,6 +2,11 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
+  <script>
+    if (window.location.pathname === "/index.html") {
+      window.history.replaceState(null, "", "/" + window.location.search + window.location.hash);
+    }
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="yandex-verification" content="7c4ee8d470948ff7">
   <meta name="robots" content="index, follow">
