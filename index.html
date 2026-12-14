@@ -82,14 +82,26 @@
       </div>
     </section>
 
-    <section class="section section-alt" aria-labelledby="new-year-meditation-title">
+    <section class="section new-year-feature" aria-labelledby="new-year-meditation-title">
+      <style>
+        .new-year-feature { background: #f7f2e9; }
+        .new-year-feature__card { position: relative; overflow: hidden; padding: clamp(2rem, 5vw, 4rem); border: 1px solid #ba9560; border-radius: 24px; background: radial-gradient(circle at 90% 5%, rgba(205,167,100,.25), transparent 40%), linear-gradient(130deg, #173f38, #102d2b); color: #fffaf0; text-align: center; box-shadow: 0 16px 38px rgba(27,53,43,.16); }
+        .new-year-feature__badge { display: inline-block; margin: 0 0 1.15rem; padding: .4rem .9rem; border-radius: 999px; background: #e8c88d; color: #173c34; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+        .new-year-feature__card h2 { color: #fffaf0; margin: 0 0 1rem; }
+        .new-year-feature__card p:not(.new-year-feature__badge) { max-width: 650px; margin: 0 auto 1.4rem; color: #f7eddd; }
+        .new-year-feature__dates { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin-bottom: 1.7rem; }
+        .new-year-feature__dates span { padding: .5rem .85rem; border: 1px solid rgba(238,212,166,.48); border-radius: 999px; color: #fff5e3; font-size: .95rem; }
+        .new-year-feature__card .btn { background: #e8c88d; border-color: #e8c88d; color: #173c34; }
+        .new-year-feature__card .btn:hover, .new-year-feature__card .btn:focus-visible { background: #f6dfb4; border-color: #f6dfb4; color: #102d2b; }
+      </style>
       <div class="container narrow">
-        <header class="section-head">
-          <p class="eyebrow">Онлайн · 2026</p>
+        <div class="new-year-feature__card">
+          <p class="new-year-feature__badge">✦ Актуально · декабрь 2026</p>
           <h2 id="new-year-meditation-title">Новогодняя медитация 2026</h2>
-          <p>Приглашаю мягко подвести итоги года и настроиться на новый. Живая встреча — 22 декабря, онлайн — 24 декабря. С Надей Родионовой.</p>
-        </header>
-        <p class="center"><a class="btn" href="workshops/novogodnyaya-meditsiya-2026.html">Подробнее о медитации</a></p>
+          <p>Приглашаю мягко подвести итоги года, оставить позади то, что больше не служит, и настроиться на новый. С Надей Родионовой.</p>
+          <div class="new-year-feature__dates"><span>22 декабря · живая встреча</span><span>24 декабря · онлайн</span></div>
+          <a class="btn" href="workshops/novogodnyaya-meditsiya-2026.html">Подробнее о медитации</a>
+        </div>
       </div>
     </section>
 
