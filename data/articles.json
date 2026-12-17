@@ -6,7 +6,9 @@
       "excerpt": "Личный опыт Надежды Родионовой: как мантры и раскрашивание мандал помогают остановиться и сосредоточиться. Что говорят исследования.",
       "date": "2026-12-17",
       "category": "Практики",
-      "keywords": "мантры, мандалы, медитация, нейропластичность, внимание"
+      "keywords": "мантры, мандалы, медитация, нейропластичность, внимание",
+      "image": "/images/blog/mandaly.webp",
+      "shareImage": "/images/blog/mandaly-share.jpg"
     },
     {
       "slug": "kak-vernut-balans-posle-vygoraniya",
@@ -14,7 +16,9 @@
       "excerpt": "Выгорание — не лень и не слабость. Разбираем первые шаги: от признания усталости до маленьких опор в повседневной жизни.",
       "date": "2026-03-01",
       "category": "Баланс с собой",
-      "keywords": "выгорание, баланс, восстановление"
+      "keywords": "выгорание, баланс, восстановление",
+      "image": "/images/blog/balance.webp",
+      "shareImage": "/images/blog/balance-share.jpg"
     },
     {
       "slug": "granitsy-bez-chuvstva-viny",
@@ -22,7 +26,9 @@
       "excerpt": "Почему «нет» кажется предательством и как учиться защищать своё время, не разрушая отношения.",
       "date": "2026-02-12",
       "category": "Отношения",
-      "keywords": "границы, отношения, вина"
+      "keywords": "границы, отношения, вина",
+      "image": "/images/blog/granitsy.webp",
+      "shareImage": "/images/blog/granitsy-share.jpg"
     },
     {
       "slug": "tri-voprosa-pered-snom",
@@ -30,7 +36,9 @@
       "excerpt": "Короткий ритуал из коучинговой практики — вернуть внимание к себе за пять минут.",
       "date": "2026-01-20",
       "category": "Практики",
-      "keywords": "самоподдержка, вечерний ритуал, рефлексия"
+      "keywords": "самоподдержка, вечерний ритуал, рефлексия",
+      "image": "/images/blog/vecher.webp",
+      "shareImage": "/images/blog/vecher-share.jpg"
     }
   ]
 }

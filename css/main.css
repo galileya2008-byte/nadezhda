@@ -2054,3 +2054,13 @@ a:hover {
 .site-share__button:hover, .site-share__button:focus-visible { background: #e3f0f5; color: #103f3f; }
 .site-share__status { display: block; margin-top: .5rem; color: var(--text-muted); font-size: .85rem; }
 .site-share__status:empty { display: none; }
+
+/* Карточки публикаций */
+.article-preview-list { grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 1.4rem; }
+.article-preview-list > li { min-width: 0; }
+.article-preview { height: 100%; display: flex; flex-direction: column; gap: 0; padding: 0; overflow: hidden; }
+.article-preview__image { display: block; width: 100%; aspect-ratio: 5 / 3; object-fit: cover; background: var(--bg-alt); }
+.article-preview__content { display: flex; flex: 1; flex-direction: column; align-items: flex-start; gap: .55rem; padding: 1.25rem 1.4rem 1.4rem; }
+.article-preview__content h3 { margin: 0; }
+.article-preview__content p { margin: 0; }
+.article-preview__more { margin-top: auto; padding-top: .75rem; color: var(--accent-dark); font-size: .9rem; font-weight: 600; }

@@ -102,24 +102,11 @@ function enrollmentMeta(w) {
 }
 
 function articleCard(a, href) {
-  return (
-    "<li><a class=\"article-preview\" href=\"" +
-    escapeHtml(href) +
-    "\">" +
-    "<time datetime=\"" +
-    escapeHtml(a.date) +
-    "\">" +
-    escapeHtml(formatDate(a.date)) +
-    "</time>" +
-    "<div>" +
-    "<h3>" +
-    escapeHtml(a.title) +
-    "</h3>" +
-    "<p>" +
-    escapeHtml(a.excerpt) +
-    "</p>" +
-    "</div></a></li>"
-  );
+  const img = a.image ? '<img class="article-preview__image" src="' + escapeHtml(a.image) + '" alt="" width="600" height="360" loading="lazy">' : "";
+  return '<li><a class="article-preview" href="' + escapeHtml(href) + '">' + img +
+    '<div class="article-preview__content"><time datetime="' + escapeHtml(a.date) + '">' + escapeHtml(formatDate(a.date)) +
+    '</time><h3>' + escapeHtml(a.title) + '</h3><p>' + escapeHtml(a.excerpt) +
+    '</p><span class="article-preview__more">Читать статью →</span></div></a></li>';
 }
 
 function workshopCard(w, opts) {
