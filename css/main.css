@@ -2043,3 +2043,14 @@ a:hover {
     transform: none;
   }
 }
+
+.mandala-figure { margin: 2rem 0; }
+.mandala-figure img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 12px 35px rgba(26,51,64,.12); }
+.mandala-figure figcaption { margin-top: .6rem; color: var(--text-muted); font-size: .85rem; text-align: center; }
+.site-share { width: min(640px, calc(100% - 2rem)); margin: 3rem auto; padding: 1.4rem; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); text-align: center; }
+.site-share__title { margin: 0 0 .8rem; font-weight: 600; }
+.site-share__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; }
+.site-share__button { display: inline-flex; align-items: center; justify-content: center; padding: .6rem 1rem; border: 1px solid #258583; border-radius: 999px; background: transparent; color: #155e5d; font: inherit; font-size: .9rem; text-decoration: none; cursor: pointer; }
+.site-share__button:hover, .site-share__button:focus-visible { background: #e3f0f5; color: #103f3f; }
+.site-share__status { display: block; margin-top: .5rem; color: var(--text-muted); font-size: .85rem; }
+.site-share__status:empty { display: none; }

@@ -37,3 +37,31 @@
     });
   }
 })();
+
+/* Кнопки обмена текущей страницей */
+(function () {
+  var main = document.querySelector("main"); if (!main) return;
+  var canonical = document.querySelector('link[rel="canonical"]');
+  var url = canonical && canonical.href ? canonical.href : location.href.split("#")[0];
+  var title = ((document.querySelector("h1") || {}).textContent || document.title).trim();
+  var section = document.createElement("section"); section.className = "site-share"; section.setAttribute("aria-label", "Поделиться страницей");
+  var heading = document.createElement("p"); heading.className = "site-share__title"; heading.textContent = "Поделиться"; section.appendChild(heading);
+  var actions = document.createElement("div"); actions.className = "site-share__actions";
+  function link(label, href) { var a = document.createElement("a"); a.className = "site-share__button"; a.href = href; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = label; actions.appendChild(a); }
+  link("Telegram", "https://t.me/share/url?url=" + encodeURIComponent(url) + "&text=" + encodeURIComponent(title));
+  link("ВКонтакте", "https://vk.com/share.php?url=" + encodeURIComponent(url) + "&title=" + encodeURIComponent(title));
+  var copy = document.createElement("button"); copy.type = "button"; copy.className = "site-share__button"; copy.textContent = "Скопировать ссылку";
+  var status = document.createElement("span"); status.className = "site-share__status"; status.setAttribute("role", "status"); status.setAttribute("aria-live", "polite");
+  copy.addEventListener("click", async function () {
+    try {
+      if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(url);
+      else {
+        var input = document.createElement("textarea"); input.value = url; input.setAttribute("readonly", ""); input.style.position = "fixed"; input.style.left = "-9999px";
+        document.body.appendChild(input); input.select(); var ok = document.execCommand("copy"); input.remove(); if (!ok) throw new Error("copy failed");
+      }
+      status.textContent = "Ссылка скопирована";
+    } catch (e) { status.textContent = "Скопируйте ссылку из адресной строки браузера"; }
+  });
+  actions.appendChild(copy); section.appendChild(actions); section.appendChild(status);
+  var article = main.querySelector(".article-container"); if (article) article.appendChild(section); else main.appendChild(section);
+})();
