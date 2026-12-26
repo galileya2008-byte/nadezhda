@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://nadyarodionova.ru/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://nadyarodionova.ru/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://nadyarodionova.ru/about/</loc><lastmod>2026-10-19</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://nadyarodionova.ru/services/</loc><lastmod>2026-10-19</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://nadyarodionova.ru/workshops/</loc><lastmod>2026-10-19</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
@@ -21,4 +21,5 @@
   <url><loc>https://nadyarodionova.ru/blog/kak-predprinimatelyu-perestat-rabotat-bez-vyhodnyh.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://nadyarodionova.ru/blog/kak-predprinimatelyu-podvesti-itogi-goda.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://nadyarodionova.ru/blog/chto-takoe-metaportret.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nadyarodionova.ru/balans-predprinimatelya/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
 </urlset>
