@@ -19,6 +19,36 @@
   <meta name="keywords" content="Надежда Родионова, метапортрет, архетипический портрет, энергопрактик, онлайн мастерские, Надя о балансе, выгорание, отношения, род">
   <link rel="canonical" href="https://nadyarodionova.ru/">
   <link rel="stylesheet" href="css/main.css">
+  <style>
+    #business-balance{scroll-margin-top:7rem;background:linear-gradient(180deg,#e9f4f6 0%,#f2f9fb 100%);padding:clamp(2rem,4vw,4rem) 0}
+    .business-balance__panel{overflow:hidden;padding:clamp(1.25rem,4vw,3rem);border:1px solid rgba(201,168,76,.6);border-radius:28px;background:radial-gradient(ellipse at 92% 10%,rgba(126,200,227,.17),transparent 40%),radial-gradient(ellipse at 0% 40%,rgba(201,168,76,.09),transparent 50%),linear-gradient(132deg,#173f48,#133c3b 80%);box-shadow:0 20px 50px rgba(26,51,64,.16);color:#fffdf6}
+    .business-balance__intro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:clamp(1.25rem,4vw,3rem);align-items:center}
+    .business-balance__eyebrow{margin:0 0 .45rem;font-size:.74rem;letter-spacing:.13em;text-transform:uppercase;font-weight:600;color:#f0d99c}
+    .business-balance h2{color:#fffdf6;font-family:var(--font-serif);font-size:clamp(2.4rem,5vw,4rem);line-height:1.04;font-weight:600;margin:0 0 .9rem;overflow-wrap:break-word}
+    .business-balance__headline{font-family:var(--font-serif);font-size:clamp(1.35rem,2.4vw,1.85rem);line-height:1.25;color:#f0d99c;margin:0 0 1rem}
+    .business-balance__lead{color:#e7f2ef;margin:0 0 1.3rem;max-width:45em}
+    .business-balance .business-balance__primary{background:#e8c982;color:#173c3b;box-shadow:none;text-align:center;line-height:1.35;white-space:normal}
+    .business-balance .business-balance__primary:hover,.business-balance .business-balance__primary:focus-visible{background:#fff0ca;color:#173c3b}
+    .business-balance__format{color:#d0e7e5;font-size:.84rem;margin:.75rem 0 0}
+    .business-balance__portrait{margin:0;border:1px solid rgba(236,210,157,.54);border-radius:18px;background:rgba(255,255,255,.07);overflow:hidden}
+    .business-balance__portrait img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 23%;height:auto}
+    .business-balance__portrait figcaption{font-size:.98rem;font-weight:600;padding:1rem 1.15rem;line-height:1.3;color:#fffdf6}
+    .business-balance__portrait figcaption span{display:block;font-size:.79rem;font-weight:400;color:#d0e7e5;margin-top:.35rem}
+    .business-balance__topics{margin-top:clamp(2rem,4vw,3rem)}
+    .business-balance__topics>h3,.business-balance__bottom h3{font-family:var(--font-serif);color:#fffdf6;font-size:clamp(1.65rem,3vw,2.1rem);line-height:1.2;margin:0 0 .35rem}
+    .business-balance__topics>p{margin:0 0 1.3rem;color:#e7f2ef}
+    .business-balance__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+    .business-balance__card{background:#f9faf7;border:1px solid #e4dcc8;border-radius:17px;padding:1.25rem 1.4rem;display:flex;flex-direction:column;min-width:0;color:#1a3340}
+    .business-balance__number{font-family:var(--font-serif);font-size:1.35rem;color:#856928;letter-spacing:.05em}
+    .business-balance__card h4{font-family:var(--font-serif);font-size:1.45rem;font-weight:600;line-height:1.2;margin:.2rem 0 .5rem;color:#1a3340}
+    .business-balance__card p{margin:0 0 .85rem;color:#4a6270;font-size:.92rem;line-height:1.55}
+    .business-balance__card a{font-size:.9rem;font-weight:600;margin-top:auto;text-decoration:none;color:#176967;line-height:1.4}
+    .business-balance__card a:hover,.business-balance__card a:focus-visible{text-decoration:underline;color:#0d4f4d}
+    .business-balance__bottom{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;border-top:1px solid rgba(236,210,157,.24);margin-top:1.75rem;padding-top:1.6rem}
+    .business-balance__bottom>div{flex:1 1 270px}.business-balance__bottom p{margin:.4rem 0 0;color:#e7f2ef;font-size:.94rem}
+    @media(max-width:720px){.business-balance__intro,.business-balance__grid{grid-template-columns:1fr}.business-balance__portrait{max-width:340px}.business-balance__panel{border-radius:20px}.business-balance__bottom .btn{width:100%}}
+    @media(max-width:420px){.business-balance__card{padding:1rem}.business-balance__primary{width:100%}.business-balance__eyebrow{letter-spacing:.07em}}
+  </style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -41,6 +71,7 @@
       <nav id="site-nav" class="site-nav">
         <a href="about/index.html">Обо мне</a>
         <a href="services/index.html">С чем приходят</a>
+        <a href="#business-balance">Предпринимателям</a>
         <a href="workshops/index.html">Мастерские</a>
         <a href="practice/index.html">Практика</a>
         <a href="blog/index.html">Статьи</a>
@@ -62,6 +93,7 @@
             <a class="btn" href="#recognize">Узнать себя в запросах</a>
             <a class="btn btn-ghost" href="https://t.me/nadya_rodionova" target="_blank" rel="noopener">Записаться на сессию</a><span style="display:block; margin-top:.5rem"><a class="btn btn-ghost" href="mailto:nadya.rodionova@mail.ru">Написать на почту</a></span>
           </div>
+          <p style="margin:-.8rem 0 1.5rem"><a class="link-arrow" href="#business-balance">Ведёте своё дело? Баланс предпринимателя</a></p>
           <ul class="hero-stats">
             <li><strong>17+</strong> лет медитации и практик</li>
             <li><strong>250+</strong> часов индивидуальных сессий</li>
@@ -77,6 +109,61 @@
               <li>«С родом что-то не так, не понимаю что»</li>
               <li>«Хочу понять себя глубже, не через тест из интернета»</li>
             </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section business-balance" id="business-balance" aria-labelledby="business-balance-title">
+      <div class="container">
+        <div class="business-balance__panel">
+          <div class="business-balance__intro">
+            <div class="business-balance__copy">
+              <p class="business-balance__eyebrow"><span aria-hidden="true">✦</span> Для предпринимателей и экспертов</p>
+              <h2 id="business-balance-title">Баланс предпринимателя</h2>
+              <p class="business-balance__headline">Ваше дело не должно стоить вам жизни вне бизнеса.</p>
+              <p class="business-balance__lead">Когда ответственность за клиентов, команду и доход лежит на вас, легко потерять ощущение опоры. На индивидуальных встречах исследуем, что происходит с вами за пределами цифр и задач, и ищем следующий посильный шаг.</p>
+              <a class="btn business-balance__primary" href="https://t.me/nadya_rodionova" target="_blank" rel="noopener">Обсудить свой запрос с Надей →</a>
+              <p class="business-balance__format">Индивидуально · Онлайн · 60–90 минут</p>
+            </div>
+            <figure class="business-balance__portrait">
+              <img src="/images/blog/chto-takoe-metaportret.jpg" alt="Надежда Родионова" width="600" height="360" loading="lazy" decoding="async">
+              <figcaption>Надежда Родионова <span>Практики самопознания и разбор Метапортрета</span></figcaption>
+            </figure>
+          </div>
+          <div class="business-balance__topics">
+            <h3>С чем можно прийти?</h3>
+            <p>Выберите тему, которая сейчас ближе. Начать можно с бесплатной статьи.</p>
+            <div class="business-balance__grid">
+              <article class="business-balance__card">
+                <span class="business-balance__number" aria-hidden="true">01</span>
+                <h4>Бизнес занимает всю жизнь</h4>
+                <p>Работаете без выходных, трудно отдыхать, передавать задачи и отделять себя от своего дела.</p>
+                <a href="/blog/kak-predprinimatelyu-perestat-rabotat-bez-vyhodnyh.html">5 шагов к балансу <span aria-hidden="true">→</span></a>
+              </article>
+              <article class="business-balance__card">
+                <span class="business-balance__number" aria-hidden="true">02</span>
+                <h4>Сложно принимать решения</h4>
+                <p>Не понимаете, продолжать проект или менять направление. Страх потерь мешает увидеть варианты.</p>
+                <a href="/blog/kak-ponyat-pora-li-zakryvat-biznes-proekt.html">Как оценить перспективы проекта <span aria-hidden="true">→</span></a>
+              </article>
+              <article class="business-balance__card">
+                <span class="business-balance__number" aria-hidden="true">03</span>
+                <h4>Деньги и повторяющиеся ситуации</h4>
+                <p>Замечаете знакомые реакции на финансовые решения, ответственность или взаимодействие с людьми.</p>
+                <a href="/blog/chto-takoe-metaportret.html">Познакомиться с Метапортретом <span aria-hidden="true">→</span></a>
+              </article>
+              <article class="business-balance__card">
+                <span class="business-balance__number" aria-hidden="true">04</span>
+                <h4>Хочется расти без гонки</h4>
+                <p>Есть опыт и идеи, но трудно выбрать приоритет и понять, что действительно важно на новом этапе.</p>
+                <a href="/blog/kak-predprinimatelyu-podvesti-itogi-goda.html">Практика подведения итогов <span aria-hidden="true">→</span></a>
+              </article>
+            </div>
+          </div>
+          <div class="business-balance__bottom">
+            <div><h3>Не обязательно знать, с чего начать.</h3><p>Напишите мне пару предложений о вашей ситуации. Уточним запрос и подберём подходящий формат работы.</p></div>
+            <a class="btn business-balance__primary" href="https://t.me/nadya_rodionova" target="_blank" rel="noopener">Написать Наде</a>
           </div>
         </div>
       </div>
