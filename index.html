@@ -34,6 +34,16 @@
     .business-balance__portrait img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 23%;height:auto}
     .business-balance__portrait figcaption{font-size:.98rem;font-weight:600;padding:1rem 1.15rem;line-height:1.3;color:#fffdf6}
     .business-balance__portrait figcaption span{display:block;font-size:.79rem;font-weight:400;color:#d0e7e5;margin-top:.35rem}
+    .business-balance__offers{margin-top:clamp(2rem,4vw,3rem)}
+    .business-balance__offers>h3{font-family:var(--font-serif);color:#fffdf6;font-size:clamp(1.65rem,3vw,2.1rem);line-height:1.2;margin:0 0 .45rem}
+    .business-balance__offers>p{color:#e7f2ef;margin:0 0 1.3rem}
+    .business-balance__offer{background:linear-gradient(145deg,#fffdfa,#f7f1e4);border:1px solid #e3c88a;border-radius:20px;padding:1.5rem;display:flex;flex-direction:column;text-align:center;min-width:0;color:#173c3b}
+    .business-balance__offer h4{font-family:var(--font-serif);font-size:clamp(1.45rem,2.5vw,1.8rem);line-height:1.18;margin:0 0 .8rem}
+    .business-balance__offer .offer-price{font-family:var(--font-serif);font-size:clamp(2.1rem,4vw,2.8rem);line-height:1.15;color:#173c3b;font-weight:600;white-space:nowrap;margin:0 0 .3rem}
+    .business-balance__offer .offer-format{font-weight:600;color:#856928;font-size:.88rem;margin:0 0 1rem}
+    .business-balance__offer p:not(.offer-price):not(.offer-format){font-size:.92rem;line-height:1.55;color:#4a6270;margin:0 0 1.2rem}
+    .business-balance__offer .btn{margin-top:auto;background:#173c3b;color:#fffdf6;white-space:normal;line-height:1.3}
+    .business-balance__offer .btn:hover,.business-balance__offer .btn:focus-visible{background:#285b59;color:#fffdf6}
     .business-balance__topics{margin-top:clamp(2rem,4vw,3rem)}
     .business-balance__topics>h3,.business-balance__bottom h3{font-family:var(--font-serif);color:#fffdf6;font-size:clamp(1.65rem,3vw,2.1rem);line-height:1.2;margin:0 0 .35rem}
     .business-balance__topics>p{margin:0 0 1.3rem;color:#e7f2ef}
@@ -93,7 +103,7 @@
             <a class="btn" href="#recognize">Узнать себя в запросах</a>
             <a class="btn btn-ghost" href="https://t.me/nadya_rodionova" target="_blank" rel="noopener">Записаться на сессию</a><span style="display:block; margin-top:.5rem"><a class="btn btn-ghost" href="mailto:nadya.rodionova@mail.ru">Написать на почту</a></span>
           </div>
-          <p style="margin:-.8rem 0 1.5rem"><a class="link-arrow" href="#business-balance">Ведёте своё дело? Баланс предпринимателя</a></p>
+          <p style="margin:-.35rem 0 1.5rem"><a class="btn" style="background:#173f48;color:#fffdf6;white-space:normal;text-align:center" href="#business-offers">Предпринимателям: консультации и сопровождение →</a></p>
           <ul class="hero-stats">
             <li><strong>17+</strong> лет медитации и практик</li>
             <li><strong>250+</strong> часов индивидуальных сессий</li>
@@ -124,13 +134,33 @@
               <p class="business-balance__headline">Ваше дело не должно стоить вам жизни вне бизнеса.</p>
               <p class="business-balance__lead">Когда ответственность за клиентов, команду и доход лежит на вас, легко потерять ощущение опоры. На индивидуальных встречах исследуем, что происходит с вами за пределами цифр и задач, и ищем следующий посильный шаг.</p>
               <a class="btn business-balance__primary" href="https://t.me/nadya_rodionova" target="_blank" rel="noopener">Обсудить свой запрос с Надей →</a>
-              <p class="business-balance__format">Индивидуально · Онлайн · 60–90 минут</p>
+              <p class="business-balance__format">Индивидуальная работа онлайн · Форматы на 2027 год</p>
               <p style="margin:.85rem 0 0"><a href="/balans-predprinimatelya/" style="color:#f0d99c;font-weight:600">Подробнее о работе с предпринимателями →</a></p>
             </div>
             <figure class="business-balance__portrait">
               <img src="/images/blog/chto-takoe-metaportret.jpg" alt="Надежда Родионова" width="600" height="360" loading="lazy" decoding="async">
               <figcaption>Надежда Родионова <span>Практики самопознания и разбор Метапортрета</span></figcaption>
             </figure>
+          </div>
+          <div class="business-balance__offers" id="business-offers" style="scroll-margin-top:7rem">
+            <h3>Выберите формат работы в 2027 году</h3>
+            <p>Одна встреча по конкретному запросу или последовательное сопровождение на три месяца.</p>
+            <div class="business-balance__grid">
+              <article class="business-balance__offer">
+                <h4>Консультация по вашему запросу</h4>
+                <p class="offer-price">15 000 ₽</p>
+                <p class="offer-format">Онлайн · до 60 минут</p>
+                <p>Когда нужно рассмотреть конкретную ситуацию в работе, наметить следующий шаг или исследовать повторяющийся сценарий через архетипический портрет.</p>
+                <a class="btn" href="https://t.me/nadya_rodionova?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B8%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%83%D1%8E%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E%20%D0%BF%D0%BE%20%D1%81%D0%B2%D0%BE%D0%B5%D0%BC%D1%83%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BF%D1%80%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%BC%D1%83%20%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D1%83." target="_blank" rel="noopener" data-track="telegram_click">Обсудить консультацию</a>
+              </article><article class="business-balance__offer">
+                <h4>Архетипическое сопровождение</h4>
+                <p class="offer-price">45 000 ₽</p>
+                <p class="offer-format">3 месяца · не менее 4 сессий</p>
+                <p>Для более последовательной работы: базовый алгоритм портрета, квадранты Метапортрета и исследование выбранного запроса.</p>
+                <a class="btn" href="https://t.me/nadya_rodionova?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BE%D0%B1%20%D0%B0%D1%80%D1%85%D0%B5%D1%82%D0%B8%D0%BF%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%BC%20%D1%81%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%BD%D0%B0%20%D1%82%D1%80%D0%B8%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86%D0%B0." target="_blank" rel="noopener" data-track="telegram_click">Обсудить сопровождение</a>
+              </article>
+            </div>
+            <p style="margin:1rem 0 0;text-align:center"><a href="/services/#konsultacii-2027" style="color:#f0d99c;font-weight:600">Все консультации и условия работы →</a></p>
           </div>
           <div class="business-balance__topics">
             <h3>С чем можно прийти?</h3>
@@ -167,29 +197,6 @@
             <div><h3>Не обязательно знать, с чего начать.</h3><p>Напишите мне пару предложений о вашей ситуации. Уточним запрос и подберём подходящий формат работы.</p></div>
             <a class="btn business-balance__primary" href="https://t.me/nadya_rodionova" target="_blank" rel="noopener">Написать Наде</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section new-year-feature" aria-labelledby="new-year-meditation-title">
-      <style>
-        .new-year-feature { background: #f7f2e9; }
-        .new-year-feature__card { position: relative; overflow: hidden; padding: clamp(2rem, 5vw, 4rem); border: 1px solid #ba9560; border-radius: 24px; background: radial-gradient(circle at 90% 5%, rgba(205,167,100,.25), transparent 40%), linear-gradient(130deg, #173f38, #102d2b); color: #fffaf0; text-align: center; box-shadow: 0 16px 38px rgba(27,53,43,.16); }
-        .new-year-feature__badge { display: inline-block; margin: 0 0 1.15rem; padding: .4rem .9rem; border-radius: 999px; background: #e8c88d; color: #173c34; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
-        .new-year-feature__card h2 { color: #fffaf0; margin: 0 0 1rem; }
-        .new-year-feature__card p:not(.new-year-feature__badge) { max-width: 650px; margin: 0 auto 1.4rem; color: #f7eddd; }
-        .new-year-feature__dates { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin-bottom: 1.7rem; }
-        .new-year-feature__dates span { padding: .5rem .85rem; border: 1px solid rgba(238,212,166,.48); border-radius: 999px; color: #fff5e3; font-size: .95rem; }
-        .new-year-feature__card .btn { background: #e8c88d; border-color: #e8c88d; color: #173c34; }
-        .new-year-feature__card .btn:hover, .new-year-feature__card .btn:focus-visible { background: #f6dfb4; border-color: #f6dfb4; color: #102d2b; }
-      </style>
-      <div class="container narrow">
-        <div class="new-year-feature__card">
-          <p class="new-year-feature__badge">✦ Актуально · декабрь 2026</p>
-          <h2 id="new-year-meditation-title">Новогодняя медитация 2026</h2>
-          <p>Приглашаю мягко подвести итоги года, оставить позади то, что больше не служит, и настроиться на новый. С Надей Родионовой.</p>
-          <div class="new-year-feature__dates"><span>24 декабря · онлайн</span></div>
-          <a class="btn" href="workshops/novogodnyaya-meditsiya-2026.html">Подробнее о медитации</a>
         </div>
       </div>
     </section>
@@ -296,14 +303,11 @@
     <section class="section reveal">
       <div class="container">
         <header class="section-head">
-          <h2>Ближайшие мастерские</h2>
-          <p>Если откликается тема — откройте мастерскую и посмотрите программу.</p>
+          <h2>Мастерские</h2>
+          <p>Сейчас актуальные даты новых групп уточняются. Познакомьтесь с прошлыми программами или напишите Наде, чтобы узнать о ближайших встречах.</p>
         </header>
-        <ul class="workshop-list" id="home-workshops">
-          <li class="workshop-card workshop-card--compact workshop-card--has-page workshop-card--mini" data-page="workshops/rod-i-sila-roda-mini.html"><div class="workshop-card-head"><span class="workshop-badge workshop-badge--mini">Мини · 2 недели</span><span class="workshop-status workshop-status--open">Запись открыта</span><span class="workshop-schedule-pill">Запланирована</span><h3><a class="workshop-title-link" href="workshops/rod-i-sila-roda-mini.html">🌿 Род и сила рода · 2 ступень</a></h3></div><p class="workshop-excerpt">14 дней онлайн: отягощения рода, сила и положительные стороны рода, родовая коммуникация и интеграция. Продолжение или отдельный вход.</p><ul class="workshop-meta"><li><strong>23 октября — 5 ноября</strong></li><li>14 дней</li></ul><a class="btn" href="workshops/rod-i-sila-roda-mini.html">Подробнее</a></li>
-          <li class="workshop-card workshop-card--compact workshop-card--has-page" data-page="workshops/otnosheniya-muzhskaya-zhenskaya.html"><div class="workshop-card-head"><span class="workshop-status workshop-status--open">Запись открыта</span><span class="workshop-schedule-pill">Запланирована</span><h3><a class="workshop-title-link" href="workshops/otnosheniya-muzhskaya-zhenskaya.html">🤍 Фокус-группа по отношениям</a></h3></div><p class="workshop-excerpt">Шесть недель о контакте и автономии, эмоциях, границах, конфликтах и живости в отношениях. Запись до 15 ноября.</p><ul class="workshop-meta"><li><strong>16 ноября — 27 декабря</strong></li><li>6 недель</li></ul><a class="btn" href="workshops/otnosheniya-muzhskaya-zhenskaya.html">Подробнее</a></li>
-        </ul>
-        <p class="center"><a class="link-arrow" href="workshops/index.html">Все мастерские</a></p>
+        <ul class="workshop-list" id="home-workshops"></ul>
+        <p class="center"><a class="link-arrow" href="workshops/index.html">Программы и архив мастерских →</a></p>
       </div>
     </section>
 
